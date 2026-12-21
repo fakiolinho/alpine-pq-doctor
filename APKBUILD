@@ -1,4 +1,5 @@
 # Contributor: Marios Fakiolas <m.fakiolas@hotmail.gr>
+# Maintainer: Marios Fakiolas <m.fakiolas@hotmail.gr>
 pkgname=pq-doctor
 pkgver=0.28.0
 pkgrel=0
@@ -12,7 +13,6 @@ makedepends="
 	cmake
 	"
 source="https://github.com/fakiolinho/pq-doctor/archive/v$pkgver/pq-doctor-$pkgver.tar.gz"
-builddir="$srcdir"/pq-doctor-$pkgver
 
 prepare() {
 	default_prepare
