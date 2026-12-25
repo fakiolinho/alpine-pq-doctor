@@ -1,7 +1,7 @@
 # Contributor: Marios Fakiolas <m.fakiolas@hotmail.gr>
 # Maintainer: Marios Fakiolas <m.fakiolas@hotmail.gr>
 pkgname=pq-doctor
-pkgver=0.58.0
+pkgver=0.59.0
 pkgrel=0
 pkgdesc="Post-quantum readiness audit for hosts, endpoints, containers, Kubernetes and clouds"
 url="https://fakiolinho.github.io/pq-doctor/"
@@ -50,5 +50,5 @@ package() {
 }
 
 sha512sums="
-6fbbc2dca010c05edf2c6fc2b09fadeb1c2c526594a22702eec494010fa553a6e46d5384c1d57bd841faba51c81bcadc6c405d78824602a243724f63c04e69b1  pq-doctor-0.58.0.tar.gz
+4ea80f916860adff565dbb88500d2f6784ed1e3587c6117906c3347786384aa584d93c9f8722188d6b82bc5149a83954acef4beeb74aa512e79511e871774ee8  pq-doctor-0.59.0.tar.gz
 "
